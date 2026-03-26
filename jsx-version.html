@@ -90,9 +90,34 @@
                     'Background Agents',
                 ],
                 buttonText: 'Get Enterprise',
+                buttonVariant: 'secondary',
+            };
+            const MarinPlan = {
+                title: 'Marin',
+                priceAmount: '$69',
+                pricePeriod: '/mo.',
+                includesText: 'Everything in Pro, plus:',
+                features: [
+                    'Priority support',
+                    'Custom pricing',
+                    'Custom features',
+                ],
+                buttonText: 'Get Marin for free',
+                buttonVariant: 'tertiary',
+            };
+            const DesignPlan = {
+                title: 'Design',
+                priceAmount: '$99',
+                pricePeriod: '/mo.',
+                includesText: 'Everything in Pro, plus:',
+                features: [
+                    'Priority support',
+                    'Custom pricing',
+                    'Custom features',
+                ],
+                buttonText: 'Get Design for free',
                 buttonVariant: 'primary',
             };
-
             return (
                 // <> is a React Fragment - it groups elements without adding extra HTML divs
                 <>
@@ -103,6 +128,8 @@
                         <PricingCard {...hobbyPlan} />
                         <PricingCard {...proPlan} />
                         <PricingCard {...enterprisePlan} />
+                        <PricingCard {...MarinPlan} />
+                        <PricingCard {...DesignPlan} />
                     </div>
                 </>
             );
